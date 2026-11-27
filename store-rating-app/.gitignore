@@ -1,0 +1,11 @@
+PORT=5000
+DB_HOST=localhost
+DB_USER=tejas
+DB_PASSWORD=Tejas@123
+DB_NAME=store_rating_app
+JWT_SECRET=change_this_to_a_long_random_secret
+
+ADMIN_NAME=System Administrator Account
+ADMIN_EMAIL=tejas@email.com
+ADMIN_ADDRESS=Admin Office Address
+ADMIN_PASSWORD=tejas@1234
